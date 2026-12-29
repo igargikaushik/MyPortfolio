@@ -4,7 +4,7 @@ const A = 'https://api.getlayers.ai/storage/v1/object/public/public/assets/lumor
 export default {
   name: 'Gargi',                       
   watermark: '',                   
-  seoTitle: 'Developer and Engineer',
+  seoTitle: 'igargikaushik|Portfolio',
   description: 'Portfolio of Gargi.',
   email: 'ggkaushik2004@gmail.com',                
   location: 'Delhi',
